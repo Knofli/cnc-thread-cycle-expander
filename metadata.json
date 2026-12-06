@@ -1,0 +1,6 @@
+{
+  "name": "ZávitCAM — Generátor CNC závitů",
+  "description": "Generátor rozepsaného G-kódu (G33/G76) pro soustružení závitů na strojích Fanuc, Siemens a Heidenhain s živým náhledem dráhy nástroje a šablonami.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
